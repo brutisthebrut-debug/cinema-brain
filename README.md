@@ -1,5 +1,9 @@
 # Cinema Brain
 
+> **What is Cinema Brain, in 30 seconds?** A personal movie-recommendation engine built on Daniel's own Letterboxd history (1,534 films logged). It learns what he actually likes — from reviewed film traits and his own reactions — then recommends five unwatched films and explains why. Predictions are frozen *before* he watches, so the outcome is honest, and the system measures **Recommendation Trust**: of five recommended films, how many was he genuinely glad he watched?
+>
+> **Built by Daniel Marlin** using AI-assisted development with human review. Python 3.11+, v0.3 — Recommendation Intelligence. Local-first by design: raw Letterboxd exports stay local and out of Git.
+
 Cinema Brain is Daniel's private, local-first movie intelligence system. It turns
 Letterboxd history, reviewed film traits, explicit reactions, current context, and
 frozen recommendation outcomes into explainable recommendations that can improve
