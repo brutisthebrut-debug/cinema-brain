@@ -1,0 +1,1339 @@
+{
+  "version": "1.0.0-candidate",
+  "registry_version": "1.0.0",
+  "films": [
+    {
+      "film_key": "title:its-a-wonderful-life:1946",
+      "title": "It's a Wonderful Life",
+      "year": 1946,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "warmth",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A small town's collective goodwill saves George Bailey."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.97,
+          "confidence": 0.96,
+          "source": "human_authored",
+          "rationale": "George's life is shown its worth and he chooses it again."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The Baileys and Bedford Falls hold together as one family."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "An idealized small-town American past."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.96,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Christmas Eve is the night everything turns."
+        }
+      ]
+    },
+    {
+      "film_key": "title:die-hard:1988",
+      "title": "Die Hard",
+      "year": 1988,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "action_spectacle",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The Nakatomi tower siege is a landmark action set piece."
+        },
+        {
+          "trait_id": "caper_energy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The takeover is a heist wearing a terrorist's coat."
+        },
+        {
+          "trait_id": "christmas_eve_fit",
+          "value": 0.7,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Set at a Christmas Eve office party."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Endlessly rewatchable, especially every December."
+        },
+        {
+          "trait_id": "group_watch_energy",
+          "value": 0.9,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A room full of people quoting it together."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-muppet-christmas-carol:1992",
+      "title": "The Muppet Christmas Carol",
+      "year": 1992,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "musical_numbers",
+          "value": 0.9,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Songs carry the story, including the cut opening number."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The Muppets play Dickens straight and warm."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Made to be a child's first Christmas Carol."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Scrooge's change of heart is the whole film."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A yearly ritual for many families."
+        }
+      ]
+    },
+    {
+      "film_key": "title:gremlins:1984",
+      "title": "Gremlins",
+      "year": 1984,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "dark_holiday",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Christmas in Kingston Falls turns into a monster siege."
+        },
+        {
+          "trait_id": "slapstick_chaos",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The gremlins wreck the town in escalating slapstick."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.6,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "The Christmas setting is there to be undercut by chaos."
+        },
+        {
+          "trait_id": "practical_effects",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Creature puppets and animatronics are the whole show."
+        },
+        {
+          "trait_id": "group_watch_energy",
+          "value": 0.9,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Best watched with a crowd shouting at the screen."
+        }
+      ]
+    },
+    {
+      "film_key": "title:elf:2003",
+      "title": "Elf",
+      "year": 2003,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Buddy's joy is the film's entire engine."
+        },
+        {
+          "trait_id": "slapstick_chaos",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Buddy breaks New York in physical-comedy set pieces."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "An adult who kept a child's belief in Santa."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Buddy finds his real father and a family to belong to."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Pure sugar, rewatched every December."
+        }
+      ]
+    },
+    {
+      "film_key": "title:klaus:2019",
+      "title": "Klaus",
+      "year": 2019,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A new Santa origin built on kindness spreading."
+        },
+        {
+          "trait_id": "found_family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Jesper, Klaus, and Alva become a family by choice."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Jesper starts selfish and ends generous."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Painterly light and hand-drawn craft throughout."
+        },
+        {
+          "trait_id": "warmth",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The town thaws as the characters do."
+        }
+      ]
+    },
+    {
+      "film_key": "title:a-christmas-story:1983",
+      "title": "A Christmas Story",
+      "year": 1983,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "nostalgia",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A remembered 1940s childhood, narrated from adulthood."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Seen entirely through Ralphie's eyes."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The Parkers bicker and love each other in equal measure."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A chain of comic set pieces: the lamp, the tongue, the dogs."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The 24-hour marathon film."
+        }
+      ]
+    },
+    {
+      "film_key": "title:black-christmas:1974",
+      "title": "Black Christmas",
+      "year": 1974,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "dark_holiday",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A sorority house at Christmas, stalked by an unseen caller."
+        },
+        {
+          "trait_id": "isolation",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The house empties for the holidays and the girls are cut off."
+        },
+        {
+          "trait_id": "sustained_uncertainty",
+          "value": 0.9,
+          "confidence": 0.88,
+          "source": "human_authored",
+          "rationale": "The killer's identity is never resolved."
+        },
+        {
+          "trait_id": "paranoia",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The calls come from inside the house."
+        },
+        {
+          "trait_id": "slow_burn",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Dread builds through phone calls and empty rooms."
+        }
+      ]
+    },
+    {
+      "film_key": "title:love-actually:2003",
+      "title": "Love Actually",
+      "year": 2003,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Nine interwoven London love stories."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Almost every story is about wanting someone out of reach."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Christmas is the deadline and the backdrop for all of it."
+        },
+        {
+          "trait_id": "connection",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Love, in all its forms, is the thesis."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Messy and sentimental, rewatched every year anyway."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-nightmare-before-christmas:1993",
+      "title": "The Nightmare Before Christmas",
+      "year": 1993,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "gothic_fantasy",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Halloween Town's king tries to run Christmas."
+        },
+        {
+          "trait_id": "musical_numbers",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Danny Elfman's songs drive the whole film."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.8,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Christmas through Halloween eyes."
+        },
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Stop-motion design that defined a look."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A child's logic applied to both holidays."
+        }
+      ]
+    },
+    {
+      "film_key": "title:national-lampoons-christmas-vacation:1989",
+      "title": "National Lampoon's Christmas Vacation",
+      "year": 1989,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "slapstick_chaos",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Clark's Christmas collapses in escalating disasters."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The whole extended Griswold clan piles in."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Family is the reason for the chaos and the reason to endure it."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.8,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Clark wants the perfect family Christmas more than anything."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Quoted every December without fail."
+        }
+      ]
+    },
+    {
+      "film_key": "title:carol:2015",
+      "title": "Carol",
+      "year": 2015,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Two women wanting each other across a 1950s divide."
+        },
+        {
+          "trait_id": "queer_joy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A queer love story that ends in hope, not tragedy."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Grainy 16mm, Christmas light, and glances."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The cost of the era hangs over every scene."
+        },
+        {
+          "trait_id": "winter_atmosphere",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A cold New York Christmas, coats and windows and snow."
+        }
+      ]
+    },
+    {
+      "film_key": "title:home-alone:1990",
+      "title": "Home Alone",
+      "year": 1990,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "slapstick_chaos",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The burglar traps are pure cartoon violence."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A kid's dream: the whole house to himself."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Kevin learns he wants his family back."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Christmas morning reunion is the payoff."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The definitive family Christmas rewatch."
+        }
+      ]
+    },
+    {
+      "film_key": "title:krampus:2015",
+      "title": "Krampus",
+      "year": 2015,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "dark_holiday",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The anti-Santa punishes a family that lost the spirit."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A dysfunctional family Christmas is the setup."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.7,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "The family's bickering is the comic engine before the horror."
+        },
+        {
+          "trait_id": "practical_effects",
+          "value": 0.9,
+          "confidence": 0.88,
+          "source": "human_authored",
+          "rationale": "Creature work and puppetry carry the monsters."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.5,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Cheer is what the family has lost and must earn back."
+        }
+      ]
+    },
+    {
+      "film_key": "title:edward-scissorhands:1990",
+      "title": "Edward Scissorhands",
+      "year": 1990,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "gothic_fantasy",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A gothic castle above a pastel suburb."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Edward loves Kim and can never hold her."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.9,
+          "confidence": 0.88,
+          "source": "human_authored",
+          "rationale": "The ending is beautiful and sad in equal measure."
+        },
+        {
+          "trait_id": "winter_atmosphere",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The snow Edward makes is the film's signature image."
+        },
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Burton's most painterly film."
+        }
+      ]
+    },
+    {
+      "film_key": "title:scrooged:1988",
+      "title": "Scrooged",
+      "year": 1988,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "satirical_bite",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A TV executive weaponizes Christmas for ratings."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Frank Cross is visited, broken down, and rebuilt."
+        },
+        {
+          "trait_id": "holiday_cynicism",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The film opens on pure Christmas cynicism."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.8,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A chaotic cast of ghosts, staff, and family."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.7,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Cheer arrives only after the cynicism is burned off."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-shop-around-the-corner:1940",
+      "title": "The Shop Around the Corner",
+      "year": 1940,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Two pen pals who despise each other at work."
+        },
+        {
+          "trait_id": "meet_cute_energy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The reveal is one of cinema's great meetings."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A vanished Budapest of small shops and letters."
+        },
+        {
+          "trait_id": "warmth",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Lubitsch's humanist comedy at its warmest."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Christmas Eve is the night the truth comes out."
+        }
+      ]
+    },
+    {
+      "film_key": "title:batman-returns:1992",
+      "title": "Batman Returns",
+      "year": 1992,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "gothic_fantasy",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Gotham at Christmas, all snow and gargoyles."
+        },
+        {
+          "trait_id": "dark_holiday",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A Christmas tree lighting opens a film of outcasts."
+        },
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Burton's Gotham is at its most expressionist."
+        },
+        {
+          "trait_id": "winter_atmosphere",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Snow covers nearly every scene."
+        },
+        {
+          "trait_id": "satirical_bite",
+          "value": 0.8,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Max Shreck's corporate Christmas is the villain's plot."
+        }
+      ]
+    },
+    {
+      "film_key": "title:happiest-season:2020",
+      "title": "Happiest Season",
+      "year": 2020,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "queer_joy",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A queer Christmas rom-com that ends happy."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Abby wants a Christmas where she does not have to hide."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The Harper family Christmas is the whole battlefield."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The film wants to be a classic holiday rom-com, queerly."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Warm, funny, and rewatchable in December."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-holiday:2006",
+      "title": "The Holiday",
+      "year": 2006,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Two women swap houses to escape heartbreak."
+        },
+        {
+          "trait_id": "meet_cute_energy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Both new romances start with a charming collision."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A snow-globe rom-com built for December nights."
+        },
+        {
+          "trait_id": "winter_atmosphere",
+          "value": 0.8,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "English snow and LA sun as two winter moods."
+        },
+        {
+          "trait_id": "connection",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Strangers become the people who fix each other."
+        }
+      ]
+    },
+    {
+      "film_key": "title:tokyo-godfathers:2003",
+      "title": "Tokyo Godfathers",
+      "year": 2003,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "found_family",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Three homeless friends become a family around a baby."
+        },
+        {
+          "trait_id": "holiday_miracle",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Coincidence after coincidence saves them on Christmas Eve."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.8,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Christmas in Tokyo, seen from the street."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Each godfather carries a loss that Christmas reopens."
+        },
+        {
+          "trait_id": "warmth",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The ending earns its warmth honestly."
+        }
+      ]
+    },
+    {
+      "film_key": "title:white-christmas:1954",
+      "title": "White Christmas",
+      "year": 1954,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "musical_numbers",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Berlin songs, including the title number, are the film."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The platonic ideal of a Hollywood Christmas."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Postwar show business remembering the war."
+        },
+        {
+          "trait_id": "connection",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Two acts reunite to save their general's inn."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The cozy Christmas musical."
+        }
+      ]
+    },
+    {
+      "film_key": "title:miracle-on-34th-street:1947",
+      "title": "Miracle on 34th Street",
+      "year": 1947,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "holiday_miracle",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The courtroom has to decide whether Santa is real."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Susan learns to believe."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Macy's parade to Christmas morning."
+        },
+        {
+          "trait_id": "warmth",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A film that believes in kindness as evidence."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Postwar New York at Christmas."
+        }
+      ]
+    },
+    {
+      "film_key": "title:a-christmas-carol:1951",
+      "title": "A Christmas Carol",
+      "year": 1951,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.98,
+          "confidence": 0.98,
+          "source": "human_authored",
+          "rationale": "Alastair Sim's Scrooge is the definitive arc."
+        },
+        {
+          "trait_id": "holiday_miracle",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Three ghosts in one night change a life."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The Cratchits' Christmas is the heart of it."
+        },
+        {
+          "trait_id": "christmas_eve_fit",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The story happens on Christmas Eve; watch it then."
+        },
+        {
+          "trait_id": "warmth",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The ending is pure warmth, earned by the haunting."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-santa-clause:1994",
+      "title": "The Santa Clause",
+      "year": 1994,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A boy who believes drags his dad into believing."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Becoming Santa is played as pure Christmas magic."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A divorced dad proving himself to his son."
+        },
+        {
+          "trait_id": "holiday_miracle",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The clause itself is the miracle."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A 90s family Christmas staple."
+        }
+      ]
+    },
+    {
+      "film_key": "title:tangerine:2015",
+      "title": "Tangerine",
+      "year": 2015,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "found_family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Sin-Dee and Alexandra hold each other up on Christmas Eve."
+        },
+        {
+          "trait_id": "christmas_eve_fit",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The whole film is one Christmas Eve in Los Angeles."
+        },
+        {
+          "trait_id": "connection",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Friendship is the only stable thing in the film."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.8,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Sin-Dee chases the boyfriend who betrayed her."
+        },
+        {
+          "trait_id": "naturalistic_acting",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Shot on iPhones with non-professional energy."
+        }
+      ]
+    },
+    {
+      "film_key": "title:violent-night:2022",
+      "title": "Violent Night",
+      "year": 2022,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "action_spectacle",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Santa beats home invaders to a pulp."
+        },
+        {
+          "trait_id": "dark_holiday",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A Christmas siege with a very un-jolly Santa."
+        },
+        {
+          "trait_id": "holiday_cynicism",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The family has lost the Christmas spirit; Santa has too."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.6,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Cheer is earned back through violence and sugarplums."
+        },
+        {
+          "trait_id": "group_watch_energy",
+          "value": 0.9,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "A crowd-pleaser built for shouting along."
+        }
+      ]
+    },
+    {
+      "film_key": "title:trading-places:1983",
+      "title": "Trading Places",
+      "year": 1983,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "satirical_bite",
+          "value": 0.98,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A bet between rich brothers about nature vs nurture."
+        },
+        {
+          "trait_id": "caper_energy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The con on the commodities exchange is the climax."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Murphy, Aykroyd, and Curtis trading the film between them."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.6,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "Christmas and New Year frame the bet and the payoff."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The funniest movie about money ever made."
+        }
+      ]
+    },
+    {
+      "film_key": "title:single-all-the-way:2021",
+      "title": "Single All the Way",
+      "year": 2021,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "queer_joy",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "A gay Christmas rom-com that ends with a kiss, not a lesson."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Peter brings a fake boyfriend home for Christmas."
+        },
+        {
+          "trait_id": "christmas_cheer",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A Hallmark-shaped Christmas, queerly centered."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "The family Christmas is warm and a little chaotic."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Sweet, funny, and easy to rewatch."
+        }
+      ]
+    },
+    {
+      "film_key": "title:eyes-wide-shut:1999",
+      "title": "Eyes Wide Shut",
+      "year": 1999,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "dream_logic",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "A night that may be a dream, a ritual, or a marriage ending."
+        },
+        {
+          "trait_id": "paranoia",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Bill cannot tell what is real or staged."
+        },
+        {
+          "trait_id": "christmas_eve_fit",
+          "value": 0.7,
+          "confidence": 0.8,
+          "source": "human_authored",
+          "rationale": "It opens at a Christmas party and the season haunts it."
+        },
+        {
+          "trait_id": "psychological_destabilization",
+          "value": 0.9,
+          "confidence": 0.88,
+          "source": "human_authored",
+          "rationale": "Jealousy unspools Bill's whole identity."
+        },
+        {
+          "trait_id": "winter_atmosphere",
+          "value": 0.85,
+          "confidence": 0.85,
+          "source": "human_authored",
+          "rationale": "Christmas lights over a cold, empty New York."
+        }
+      ]
+    },
+    {
+      "film_key": "title:when-harry-met-sally:1989",
+      "title": "When Harry Met Sally...",
+      "year": 1989,
+      "status": "candidate_review",
+      "traits": [
+        {
+          "trait_id": "meet_cute_energy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "Twelve years of almost-meetings before the meeting."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "Two friends slowly realizing they want each other."
+        },
+        {
+          "trait_id": "new_years_eve_energy",
+          "value": 0.95,
+          "confidence": 0.95,
+          "source": "human_authored",
+          "rationale": "The climax is a New Year's Eve run through the city."
+        },
+        {
+          "trait_id": "conversation_value",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The dialogue is the whole movie."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.95,
+          "confidence": 0.9,
+          "source": "human_authored",
+          "rationale": "The perfect way to close the year."
+        }
+      ]
+    }
+  ]
+}

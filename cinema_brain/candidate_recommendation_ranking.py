@@ -46,7 +46,20 @@ def rank_eligible_candidates(
     taste_graph: dict[str, Any],
     *,
     watched_film_keys: set[str] | None = None,
+    require_learned_traits: bool = True,
+    include_cold_start: bool = False,
+    cold_start_scores: dict[str, float] | None = None,
 ) -> dict[str, Any]:
+    """Rank unwatched corpus films against a taste graph.
+
+    Films abstain when evidence is thin. Two improvements over a plain
+    abstain: films whose active traits are ALL provisional abstain with
+    ``provisional_evidence_only`` (unless ``require_learned_traits`` is
+    False), and when ``include_cold_start`` is set, abstained films that carry
+    a fallback score in ``cold_start_scores`` (for example the legacy
+    watchlist score) are returned separately as flagged cold-start
+    recommendations, ranked after the confident recommendations.
+    """
     watched = watched_film_keys or set()
     eligible = [film for film in corpus.get("films", []) if film["film_key"] not in watched]
     excluded = [film for film in corpus.get("films", []) if film["film_key"] in watched]
@@ -70,6 +83,12 @@ def rank_eligible_candidates(
             reasons.append("insufficient_trait_coverage")
         if film["confidence"] < MIN_CONFIDENCE:
             reasons.append("low_confidence")
+        if (
+            require_learned_traits
+            and film["active_trait_count"] > 0
+            and film.get("provisional_trait_count", 0) >= film["active_trait_count"]
+        ):
+            reasons.append("provisional_evidence_only")
 
         record = dict(film)
         record["decision"] = "abstain" if reasons else "recommend"
@@ -86,6 +105,27 @@ def rank_eligible_candidates(
     for rank, film in enumerate(recommendations, start=1):
         film["recommendation_rank"] = rank
 
+    cold_start: list[dict[str, Any]] = []
+    cold_start_keys: set[str] = set()
+    if include_cold_start and cold_start_scores:
+        for film in abstentions:
+            fallback = cold_start_scores.get(film["film_key"])
+            if fallback is None:
+                continue
+            record = dict(film)
+            record["decision"] = "cold_start"
+            record["cold_start"] = True
+            record["fallback_score"] = float(fallback)
+            cold_start.append(record)
+            cold_start_keys.add(film["film_key"])
+        cold_start.sort(
+            key=lambda item: (item["fallback_score"], item["taste_score"], item["title"]),
+            reverse=True,
+        )
+        for offset, film in enumerate(cold_start, start=len(recommendations) + 1):
+            film["recommendation_rank"] = offset
+        abstentions = [film for film in abstentions if film["film_key"] not in cold_start_keys]
+
     return {
         "version": "0.3.0",
         "model_version": scored["model_version"],
@@ -97,12 +137,14 @@ def rank_eligible_candidates(
         "eligible_count": len(eligible),
         "recommended_count": len(recommendations),
         "abstained_count": len(abstentions),
+        "cold_start_count": len(cold_start),
         "watched_exclusions": [
             {"film_key": film["film_key"], "title": film["title"], "year": film["year"]}
             for film in excluded
         ],
         "recommendations": recommendations,
         "abstentions": abstentions,
+        "cold_start_recommendations": cold_start,
     }
 
 

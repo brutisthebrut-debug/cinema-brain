@@ -1,0 +1,147 @@
+{
+  "version": "general-identity-v1",
+  "status": "seed",
+  "review_policy": "Only records with reviewed=true are release-gating truth. Seed records must be manually checked before promotion.",
+  "records": [
+    {
+      "film_key": "title:the-shawshank-redemption:1994",
+      "canonical_title": "The Shawshank Redemption",
+      "release_year": 1994,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "redemption",
+        "hope",
+        "friendship"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:parasite:2019",
+      "canonical_title": "Parasite",
+      "release_year": 2019,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "class satire",
+        "twist",
+        "family"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:12-angry-men:1957",
+      "canonical_title": "12 Angry Men",
+      "release_year": 1957,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "moral debate",
+        "ensemble",
+        "conversation"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:moonlight:2016",
+      "canonical_title": "Moonlight",
+      "release_year": 2016,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "identity",
+        "coming of age",
+        "melancholy"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:the-grand-budapest-hotel:2014",
+      "canonical_title": "The Grand Budapest Hotel",
+      "release_year": 2014,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "stylized",
+        "witty",
+        "caper"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:before-sunrise:1995",
+      "canonical_title": "Before Sunrise",
+      "release_year": 1995,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "romance",
+        "conversation",
+        "longing"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:se7en:1995",
+      "canonical_title": "Se7en",
+      "release_year": 1995,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "twist",
+        "bleak",
+        "moral"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:memento:2000",
+      "canonical_title": "Memento",
+      "release_year": 2000,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "nonlinear",
+        "unreliable narrator",
+        "twist"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:blade-runner:1982",
+      "canonical_title": "Blade Runner",
+      "release_year": 1982,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "dystopian",
+        "identity",
+        "beautiful"
+      ],
+      "reviewed": false
+    },
+    {
+      "film_key": "title:spirited-away:2001",
+      "canonical_title": "Spirited Away",
+      "release_year": 2001,
+      "accepted_titles": [],
+      "entity_type": "film",
+      "hazards": [],
+      "expected_traits": [
+        "hand-drawn",
+        "wonder",
+        "coming of age"
+      ],
+      "reviewed": false
+    }
+  ]
+}

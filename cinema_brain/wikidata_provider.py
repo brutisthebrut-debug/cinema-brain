@@ -12,11 +12,14 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from dataclasses import dataclass
+
 from .metadata import FilmLookup, FilmMetadata
 
 ACTION_API = "https://www.wikidata.org/w/api.php"
 USER_AGENT = "CinemaBrain/0.1 (private personal movie intelligence; contact via GitHub brutisthebrut-debug/cinema-brain)"
 FILM_TYPES = {"Q11424", "Q202866", "Q24869", "Q29168811"}
+TV_TYPES = {"Q5398426", "Q25705464"}
 
 
 def _normalize_title(value: str) -> str:
@@ -90,6 +93,50 @@ def _runtime_minutes(entity: dict) -> int | None:
         if unit.endswith("/Q25235"):
             return max(1, round(amount * 60))
     return None
+
+
+def _claim_quantity(entity: dict, property_id: str) -> int | None:
+    for claim in entity.get("claims", {}).get(property_id, []):
+        value = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+        if not isinstance(value, dict):
+            continue
+        try:
+            return max(1, round(float(str(value["amount"]).lstrip("+"))))
+        except (KeyError, TypeError, ValueError):
+            continue
+    return None
+
+
+@dataclass(frozen=True)
+class TVLookup:
+    series_key: str
+    title: str
+    year: int | None = None
+
+
+@dataclass(frozen=True)
+class TVMetadata:
+    series_key: str
+    title: str
+    year: int | None
+    provider: str
+    confidence: float = 1.0
+    genres: tuple[str, ...] = ()
+    creators: tuple[str, ...] = ()
+    cast: tuple[str, ...] = ()
+    seasons: int | None = None
+    episodes: int | None = None
+    retrieved_at: str = ""
+
+    def validate(self) -> None:
+        if not self.series_key or not self.title or not self.provider:
+            raise ValueError("series_key, title, and provider are required")
+        if not 0 <= self.confidence <= 1:
+            raise ValueError("confidence must be between 0 and 1")
+        if self.seasons is not None and self.seasons <= 0:
+            raise ValueError("seasons must be positive")
+        if self.episodes is not None and self.episodes <= 0:
+            raise ValueError("episodes must be positive")
 
 
 def _labels(payload: dict, entity_ids: list[str]) -> dict[str, str]:
@@ -212,7 +259,13 @@ class WikidataProvider:
             }
         )
 
-    def _select(self, lookup: FilmLookup, search: list[dict]) -> tuple[dict, float] | None:
+    def _select(
+        self,
+        lookup: FilmLookup,
+        search: list[dict],
+        *,
+        allowed_types: set[str] = FILM_TYPES,
+    ) -> tuple[dict, float] | None:
         candidate_ids = [str(item.get("id")) for item in search if item.get("id")]
         payload = self._entities(candidate_ids)
         best: tuple[dict, float] | None = None
@@ -224,7 +277,7 @@ class WikidataProvider:
             years = _claim_years(entity)
             year_match = lookup.year is None or lookup.year in years
             types = set(_claim_entity_ids(entity, "P31"))
-            film_type = bool(types & FILM_TYPES)
+            film_type = bool(types & allowed_types)
             if title_similarity < 0.88 or not year_match or not film_type:
                 continue
             confidence = 0.72 + (0.18 * title_similarity) + (0.08 if year_match else 0) + (0.02 if film_type else 0)
@@ -265,6 +318,54 @@ class WikidataProvider:
             languages=tuple(label_map[item] for item in ids_by_field["languages"] if item in label_map),
             runtime_minutes=_runtime_minutes(entity),
             keywords=tuple(label_map[item] for item in ids_by_field["keywords"] if item in label_map),
+            retrieved_at=datetime.now(timezone.utc).isoformat(),
+        )
+        item.validate()
+        return item
+
+
+class WikidataTVProvider(WikidataProvider):
+    """Read-only CC0 television-series metadata from Wikidata.
+
+    Same strict matching as the film provider (title similarity >= 0.88,
+    year must match when given, entity must be a television series), so TV
+    picks come from a real source and never from invented data.
+    """
+
+    name = "wikidata-tv"
+
+    def fetch_tv(self, lookup: TVLookup) -> TVMetadata | None:
+        film_lookup = FilmLookup(
+            film_key=lookup.series_key, title=lookup.title, year=lookup.year
+        )
+        selected = self._select(
+            film_lookup, self._search(film_lookup), allowed_types=TV_TYPES
+        )
+        if selected is None:
+            return None
+        entity, confidence = selected
+
+        properties = {
+            "genres": "P136",
+            "creators": "P170",
+            "cast": "P161",
+        }
+        ids_by_field = {name: _claim_entity_ids(entity, prop) for name, prop in properties.items()}
+        all_ids = list(dict.fromkeys(entity_id for ids in ids_by_field.values() for entity_id in ids))
+        label_map = _labels(self._entities(all_ids), all_ids)
+
+        years = _claim_years(entity)
+        item = TVMetadata(
+            series_key=lookup.series_key,
+            title=str(entity.get("labels", {}).get("en", {}).get("value", lookup.title)),
+            year=lookup.year if lookup.year in years else (years[0] if years else lookup.year),
+            provider=self.name,
+            confidence=round(confidence, 4),
+            genres=tuple(label_map[item] for item in ids_by_field["genres"] if item in label_map),
+            creators=tuple(label_map[item] for item in ids_by_field["creators"] if item in label_map),
+            cast=tuple(label_map[item] for item in ids_by_field["cast"][:20] if item in label_map),
+            seasons=_claim_quantity(entity, "P2437"),
+            episodes=_claim_quantity(entity, "P1113"),
             retrieved_at=datetime.now(timezone.utc).isoformat(),
         )
         item.validate()
