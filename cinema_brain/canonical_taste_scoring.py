@@ -64,6 +64,9 @@ def score_canonical_films(
             "taste_score": round(raw_score, 6),
             "confidence": round(score_confidence, 6),
             "active_trait_count": len(components),
+            "provisional_trait_count": sum(
+                1 for item in components if item["taste_status"] == "provisional"
+            ),
             "trait_coverage": round(coverage, 6),
             "top_matches": positive[:5],
             "top_mismatches": negative[:5],

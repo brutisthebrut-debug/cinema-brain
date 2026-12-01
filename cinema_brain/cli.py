@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 
+from .diary_signals import build_diary_taste_graph_file
 from .golden_candidate_validation import validate_candidate, write_validation_report
 from .golden_promotion import write_promoted_dataset
 from .golden_review_workflow import build_review_template, compile_review_decisions
@@ -12,6 +13,7 @@ from .metadata_evidence_batch import extract_and_persist_metadata_evidence, writ
 from .manual_outcome_reconciliation import write_manual_outcome_reconciliation
 from .outcome_memory_promotion import promote_outcome_watch_file
 from .persisted_taste_signals import build_persisted_personal_taste_graph
+from .person_import import import_person_export, person_summary, write_person_summary
 from .post_watch_outcomes import write_post_watch_outcome
 from .profile_review_workflow import build_review_worksheet, compile_review, promote_reviewed_profiles
 from .recommend import recommend
@@ -19,7 +21,9 @@ from .report import build_report
 from .rss_sync import sync_rss, write_report
 from .sample_review import build_sample_review
 from .taste import build_taste_profile
+from .tv_recommendations import load_tv_corpus, movie_dna, recommend_tv
 from .validate import validate
+from .watchlist_ranking import rank_watchlist, refresh_watchlist
 from .wikidata_provider import WikidataProvider
 
 
@@ -47,6 +51,10 @@ def parser() -> argparse.ArgumentParser:
     outcome = sub.add_parser("record-recommendation-outcome"); outcome.add_argument("--manifest", required=True); outcome.add_argument("--snapshot", required=True); outcome.add_argument("--audit", required=True); outcome.add_argument("--submission", required=True); outcome.add_argument("--output-dir", default="outcomes")
     manual_outcome = sub.add_parser("reconcile-manual-outcome"); manual_outcome.add_argument("--evaluation", required=True); manual_outcome.add_argument("--submission", required=True); manual_outcome.add_argument("--output-dir", default="outcomes/manual")
     promote_watch = sub.add_parser("promote-outcome-watch"); promote_watch.add_argument("--outcome", required=True); promote_watch.add_argument("--manual-watches", default="data/manual/manual_watches.csv"); promote_watch.add_argument("--timezone", required=True, dest="timezone_name")
+    diary = sub.add_parser("diary-graph"); diary.add_argument("--profiles", default="config/canonical_horror_profiles_v1_reviewed.json"); diary.add_argument("--entries", required=True); diary.add_argument("--person", required=True); diary.add_argument("--output", default="profiles/diary_taste_graph.json")
+    watch = sub.add_parser("rank-watchlist"); watch.add_argument("--taste-graph", default="profiles/personal_taste_graph_v1.json"); watch.add_argument("--profiles", action="append", dest="profile_paths"); watch.add_argument("--limit", type=int, default=10); watch.add_argument("--refresh", action="store_true"); watch.add_argument("--username", default="dmarlin"); watch.add_argument("--output")
+    tv = sub.add_parser("tv-recommend"); tv.add_argument("--profiles", action="append", dest="profile_paths"); tv.add_argument("--corpus", default="config/tv_candidate_corpus_v1.json"); tv.add_argument("--min-rating", type=float, default=4.0); tv.add_argument("--top-n", type=int, default=5); tv.add_argument("--output")
+    imp = sub.add_parser("import-person-export"); imp.add_argument("--person", required=True); imp.add_argument("--export-dir", required=True); imp.add_argument("--people-dir"); imp.add_argument("--output")
     return p
 
 
@@ -86,6 +94,40 @@ def main() -> int:
         print(json.dumps({"outcome_id": outcome["outcome_id"], "binding_status": outcome["binding"]["status"], "formal_release_bound_trust_eligible": outcome["binding"]["formal_release_bound_trust_eligible"], "observed_recommendation_trust": outcome["evaluation"]["observed_recommendation_trust"], "prediction_error": outcome["evaluation"]["prediction_error"], "outcome_path": str(outcome_path), "review_candidate_id": candidate["fixture_id"] if candidate else None, "review_candidate_path": str(candidate_path) if candidate_path else None}, indent=2, ensure_ascii=False)); return 0
     if args.command == "promote-outcome-watch":
         result = promote_outcome_watch_file(Path(args.outcome), Path(args.manual_watches), timezone_name=args.timezone_name)
+        print(json.dumps(result, indent=2, ensure_ascii=False)); return 0
+    if args.command == "diary-graph":
+        print(json.dumps(build_diary_taste_graph_file(Path(args.profiles), Path(args.entries), args.person, Path(args.output)), indent=2, ensure_ascii=False)); return 0
+    if args.command == "rank-watchlist":
+        result: dict = {}
+        if args.refresh:
+            result["rss_refresh"] = refresh_watchlist(db, username=args.username).to_dict()
+        taste_graph = json.loads(Path(args.taste_graph).read_text(encoding="utf-8"))
+        profile_paths = args.profile_paths or ["config/canonical_horror_profiles_v1_reviewed.json"]
+        profile_sets = [json.loads(Path(path).read_text(encoding="utf-8")) for path in profile_paths]
+        result.update(rank_watchlist(db, taste_graph, profile_sets, limit=args.limit))
+        if args.output:
+            Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+            Path(args.output).write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(json.dumps(result, indent=2, ensure_ascii=False)); return 0
+    if args.command == "tv-recommend":
+        profile_sets = [json.loads(Path(path).read_text(encoding="utf-8")) for path in (args.profile_paths or [])]
+        dna = movie_dna(db, profile_sets, min_rating=args.min_rating)
+        result = recommend_tv(dna, load_tv_corpus(Path(args.corpus)), top_n=args.top_n)
+        if args.output:
+            Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+            Path(args.output).write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(json.dumps(result, indent=2, ensure_ascii=False)); return 0
+    if args.command == "import-person-export":
+        result = import_person_export(
+            Path(args.export_dir),
+            args.person,
+            people_dir=Path(args.people_dir) if args.people_dir else None,
+        )
+        db_path = Path(result["db_path"])
+        if args.output:
+            result["summary"] = write_person_summary(db_path, Path(args.output))
+        else:
+            result["summary"] = person_summary(db_path)
         print(json.dumps(result, indent=2, ensure_ascii=False)); return 0
     return 2
 

@@ -16,7 +16,13 @@ def _signal_strength(signal: dict[str, Any]) -> float:
     rewatches = max(int(signal.get("watch_count", 1)) - 1, 0)
     rewatch_component = min(rewatches, 4) * 0.12
     explicit = float(signal.get("explicit_sentiment", 0.0))
-    return max(-1.5, min(1.5, rating_component + liked_component + rewatch_component + explicit))
+    strength = max(-1.5, min(1.5, rating_component + liked_component + rewatch_component + explicit))
+    # Diary entries the viewer was not glad they watched carry a cap so they
+    # can never create positive affinity, however high the stars were.
+    cap = signal.get("max_signal_strength")
+    if cap is not None:
+        strength = min(strength, float(cap))
+    return strength
 
 
 def _confidence(evidence_count: int, diversity: int, agreement: float) -> float:

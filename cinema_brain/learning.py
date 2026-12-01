@@ -18,6 +18,16 @@ def _now() -> str:
 def ensure_schema(db_path: Path) -> None:
     with sqlite3.connect(db_path) as conn:
         conn.executescript(SCHEMA_SQL)
+        # CREATE TABLE IF NOT EXISTS never alters an existing table, so add
+        # columns introduced after a database was first created.
+        columns = {
+            row[1] for row in conn.execute("PRAGMA table_info(recommendation_outcomes)")
+        }
+        for column in ("glad_watched", "fit_the_moment"):
+            if column not in columns:
+                conn.execute(
+                    f"ALTER TABLE recommendation_outcomes ADD COLUMN {column} INTEGER"
+                )
 
 
 def record_trait_evidence(
@@ -138,6 +148,8 @@ def record_outcome(
     comforted: bool | None = None,
     bored: bool | None = None,
     surprised: bool | None = None,
+    glad_watched: bool | None = None,
+    fit_the_moment: bool | None = None,
 ) -> float | None:
     ensure_schema(db_path)
     if actual_rating is not None and not 0 <= actual_rating <= 5:
@@ -162,8 +174,9 @@ def record_outcome(
             INSERT INTO recommendation_outcomes(
                 run_id, film_key, started, completed, actual_rating,
                 scared, moved, comforted, bored, surprised,
+                glad_watched, fit_the_moment,
                 reaction_text, recorded_at, prediction_error
-            ) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
+            ) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
             ON CONFLICT(run_id) DO UPDATE SET
                 film_key=excluded.film_key,
                 started=excluded.started,
@@ -174,6 +187,8 @@ def record_outcome(
                 comforted=excluded.comforted,
                 bored=excluded.bored,
                 surprised=excluded.surprised,
+                glad_watched=excluded.glad_watched,
+                fit_the_moment=excluded.fit_the_moment,
                 reaction_text=excluded.reaction_text,
                 recorded_at=excluded.recorded_at,
                 prediction_error=excluded.prediction_error
@@ -189,12 +204,53 @@ def record_outcome(
                 None if comforted is None else int(comforted),
                 None if bored is None else int(bored),
                 None if surprised is None else int(surprised),
+                None if glad_watched is None else int(glad_watched),
+                None if fit_the_moment is None else int(fit_the_moment),
                 reaction_text,
                 _now(),
                 prediction_error,
             ),
         )
     return prediction_error
+
+
+def recommendation_trust(db_path: Path) -> dict[str, Any]:
+    """Aggregate Recommendation Trust from recorded outcomes.
+
+    Recommendation Trust is the glad-watched share: the fraction of recorded
+    outcomes where the viewer was genuinely glad they watched. Completion and
+    moment-fit rates are reported alongside it. The frozen releases behind
+    these outcomes are never touched; this only reads the outcomes table.
+    """
+    ensure_schema(db_path)
+    with sqlite3.connect(db_path) as conn:
+        rows = conn.execute(
+            """
+            SELECT glad_watched, completed, fit_the_moment,
+                   prediction_error
+            FROM recommendation_outcomes
+            """
+        ).fetchall()
+
+    count = len(rows)
+    glad = sum(1 for row in rows if row[0] == 1)
+    completed = sum(1 for row in rows if row[1] == 1)
+    moment_known = [row[2] for row in rows if row[2] is not None]
+    moment_fit = sum(1 for value in moment_known if value == 1)
+    errors = [abs(float(row[3])) for row in rows if row[3] is not None]
+    return {
+        "version": "recommendation-trust-1.0.0",
+        "outcome_count": count,
+        "glad_watched_count": glad,
+        "recommendation_trust": round(glad / count, 6) if count else None,
+        "completion_rate": round(completed / count, 6) if count else None,
+        "moment_fit_rate": (
+            round(moment_fit / len(moment_known), 6) if moment_known else None
+        ),
+        "mean_absolute_prediction_error": (
+            round(sum(errors) / len(errors), 6) if errors else None
+        ),
+    }
 
 
 def fetch_learning_record(db_path: Path, run_id: str) -> dict[str, Any]:

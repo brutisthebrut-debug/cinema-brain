@@ -162,6 +162,8 @@ CREATE TABLE IF NOT EXISTS recommendation_outcomes (
     comforted INTEGER,
     bored INTEGER,
     surprised INTEGER,
+    glad_watched INTEGER,
+    fit_the_moment INTEGER,
     reaction_text TEXT,
     recorded_at TEXT NOT NULL,
     prediction_error REAL

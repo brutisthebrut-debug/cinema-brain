@@ -1,0 +1,730 @@
+{
+  "version": "1.0.0",
+  "registry_version": "1.0.0",
+  "status": "candidate_review",
+  "scope": "multi-genre candidate corpus",
+  "films": [
+    {
+      "film_key": "title:the-shawshank-redemption:1994",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "traits": [
+        {
+          "trait_id": "hopeful_ending",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Hope survives twenty years of prison."
+        },
+        {
+          "trait_id": "connection",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Andy and Red's friendship is the film."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Red earns his way back to the world."
+        },
+        {
+          "trait_id": "moral_dilemma",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "Survival versus integrity inside the system."
+        },
+        {
+          "trait_id": "slow_burn",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Two decades told patiently."
+        }
+      ]
+    },
+    {
+      "film_key": "title:parasite:2019",
+      "title": "Parasite",
+      "year": 2019,
+      "traits": [
+        {
+          "trait_id": "satirical_bite",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Class war as a dark comedy of manners."
+        },
+        {
+          "trait_id": "moral_dilemma",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "No one in the film is innocent, no one is the villain."
+        },
+        {
+          "trait_id": "twist_reveal",
+          "value": 0.85,
+          "confidence": 0.9,
+          "rationale": "The house hides a second family below."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Two families circling each other."
+        },
+        {
+          "trait_id": "bleak_ending",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "The dream of escape collapses."
+        }
+      ]
+    },
+    {
+      "film_key": "title:12-angry-men:1957",
+      "title": "12 Angry Men",
+      "year": 1957,
+      "traits": [
+        {
+          "trait_id": "moral_dilemma",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "One juror against eleven, over a boy's life."
+        },
+        {
+          "trait_id": "conversation_value",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Ninety minutes in one room, all talk."
+        },
+        {
+          "trait_id": "ensemble_drama",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Twelve jurors, twelve distinct lives."
+        },
+        {
+          "trait_id": "catharsis",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Reason wins, one vote at a time."
+        }
+      ]
+    },
+    {
+      "film_key": "title:moonlight:2016",
+      "title": "Moonlight",
+      "year": 2016,
+      "traits": [
+        {
+          "trait_id": "identity",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Chiron becomes himself across three chapters."
+        },
+        {
+          "trait_id": "coming_of_age",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Childhood, adolescence, adulthood."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "The film aches in every chapter."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Moonlight on water and skin."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "Kevin is the one person Chiron reaches for."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-grand-budapest-hotel:2014",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "traits": [
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Every frame is a composed miniature."
+        },
+        {
+          "trait_id": "witty_dialogue",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Anderson's fastest, funniest script."
+        },
+        {
+          "trait_id": "ensemble_comedy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A hotel full of eccentrics."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "A vanished Europe remembered by a survivor."
+        },
+        {
+          "trait_id": "caper_energy",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "A stolen painting and a prison break."
+        }
+      ]
+    },
+    {
+      "film_key": "title:groundhog-day:1993",
+      "title": "Groundhog Day",
+      "year": 1993,
+      "traits": [
+        {
+          "trait_id": "farce_energy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "The same day, escalating disasters."
+        },
+        {
+          "trait_id": "redemption_arc",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Phil becomes a better man one repeated day at a time."
+        },
+        {
+          "trait_id": "romantic_chemistry",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "Phil and Rita, earned slowly."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.95,
+          "confidence": 0.9,
+          "rationale": "Better every time you rewatch it."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Warm, funny, and endlessly quotable."
+        }
+      ]
+    },
+    {
+      "film_key": "title:some-like-it-hot:1959",
+      "title": "Some Like It Hot",
+      "year": 1959,
+      "traits": [
+        {
+          "trait_id": "witty_dialogue",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Wilder's sharpest script."
+        },
+        {
+          "trait_id": "farce_energy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Two men in drag, on the run from the mob."
+        },
+        {
+          "trait_id": "romantic_chemistry",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Curtis, Lemmon, and Monroe at full spark."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "The funniest ending in American comedy."
+        }
+      ]
+    },
+    {
+      "film_key": "title:before-sunrise:1995",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "traits": [
+        {
+          "trait_id": "romantic_chemistry",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "One night walking Vienna, talking."
+        },
+        {
+          "trait_id": "conversation_value",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "The dialogue is the entire film."
+        },
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "They know the night ends at dawn."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "A night remembered for the rest of a life."
+        },
+        {
+          "trait_id": "bittersweet_romance",
+          "value": 0.85,
+          "confidence": 0.9,
+          "rationale": "No promises, only the sunrise."
+        }
+      ]
+    },
+    {
+      "film_key": "title:in-the-mood-for-love:2000",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "traits": [
+        {
+          "trait_id": "romantic_longing",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Two neighbors who will not act on what they feel."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "The ache is the whole film."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Corridors, clocks, and cigarette smoke."
+        },
+        {
+          "trait_id": "slow_burn",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Nothing happens, everything happens."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "1960s Hong Kong, already gone."
+        }
+      ]
+    },
+    {
+      "film_key": "title:se7en:1995",
+      "title": "Se7en",
+      "year": 1995,
+      "traits": [
+        {
+          "trait_id": "twist_reveal",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "The final sin is the twist itself."
+        },
+        {
+          "trait_id": "bleak_ending",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "One of the bleakest endings in mainstream film."
+        },
+        {
+          "trait_id": "sustained_uncertainty",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Seven days of rain and unanswered questions."
+        },
+        {
+          "trait_id": "moral_dilemma",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Somerset and Mills argue about what the city deserves."
+        },
+        {
+          "trait_id": "paranoia",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "The killer is always one step ahead."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-silence-of-the-lambs:1991",
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "traits": [
+        {
+          "trait_id": "psychological_destabilization",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Lecter dismantles Clarice's composure."
+        },
+        {
+          "trait_id": "cat_and_mouse",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Two killers, one investigator, one interview room."
+        },
+        {
+          "trait_id": "sustained_uncertainty",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Buffalo Bill stays ahead until the final house."
+        },
+        {
+          "trait_id": "naturalistic_acting",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Foster and Hopkins, face to face."
+        }
+      ]
+    },
+    {
+      "film_key": "title:memento:2000",
+      "title": "Memento",
+      "year": 2000,
+      "traits": [
+        {
+          "trait_id": "nonlinear_storytelling",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Told backwards, one scene at a time."
+        },
+        {
+          "trait_id": "unreliable_narrator",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Leonard's notes cannot be trusted."
+        },
+        {
+          "trait_id": "twist_reveal",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "The beginning reframes everything."
+        },
+        {
+          "trait_id": "paranoia",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Everyone is lying to Leonard, including Leonard."
+        },
+        {
+          "trait_id": "ambiguous_ending",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "The film ends where it began, unresolved."
+        }
+      ]
+    },
+    {
+      "film_key": "title:blade-runner:1982",
+      "title": "Blade Runner",
+      "year": 1982,
+      "traits": [
+        {
+          "trait_id": "dystopian_warning",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Los Angeles 2019 as a warning about 1982."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Neon rain and smoke, endlessly imitated."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Replicants who want more life."
+        },
+        {
+          "trait_id": "identity",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Deckard may be what he hunts."
+        },
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "A production design that built a genre."
+        }
+      ]
+    },
+    {
+      "film_key": "title:arrival:2016",
+      "title": "Arrival",
+      "year": 2016,
+      "traits": [
+        {
+          "trait_id": "speculative_world",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "First contact as a linguistics problem."
+        },
+        {
+          "trait_id": "nonlinear_storytelling",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Time is not linear for the heptapods, or for Louise."
+        },
+        {
+          "trait_id": "grief",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A mother's loss is the film's emotional core."
+        },
+        {
+          "trait_id": "melancholy",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "The ending is a choice made in full knowledge."
+        },
+        {
+          "trait_id": "awe",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "The ships, the language, the reveal."
+        }
+      ]
+    },
+    {
+      "film_key": "title:interstellar:2014",
+      "title": "Interstellar",
+      "year": 2014,
+      "traits": [
+        {
+          "trait_id": "speculative_world",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Wormholes, time dilation, and a dying Earth."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A father leaving his daughter to save her."
+        },
+        {
+          "trait_id": "awe",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "The black hole and the docking scene."
+        },
+        {
+          "trait_id": "time_travel",
+          "value": 0.85,
+          "confidence": 0.9,
+          "rationale": "Decades pass in minutes."
+        },
+        {
+          "trait_id": "sacrifice",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Everyone gives something up for the mission."
+        }
+      ]
+    },
+    {
+      "film_key": "title:spirited-away:2001",
+      "title": "Spirited Away",
+      "year": 2001,
+      "traits": [
+        {
+          "trait_id": "hand_drawn_charm",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Miyazaki's hand-drawn bathhouse."
+        },
+        {
+          "trait_id": "childlike_wonder",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "A girl wanders into a spirit world."
+        },
+        {
+          "trait_id": "animated_worldbuilding",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "A bathhouse with its own rules and gods."
+        },
+        {
+          "trait_id": "coming_of_age",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Chihiro grows up over one summer."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "Every frame could hang on a wall."
+        }
+      ]
+    },
+    {
+      "film_key": "title:spider-man-into-the-spider-verse:2018",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "traits": [
+        {
+          "trait_id": "stylized_visuals",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Comic-book printing come alive."
+        },
+        {
+          "trait_id": "coming_of_age",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Miles becomes Spider-Man."
+        },
+        {
+          "trait_id": "animated_worldbuilding",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A multiverse of Spider-people."
+        },
+        {
+          "trait_id": "family",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Miles, his parents, and his uncle."
+        },
+        {
+          "trait_id": "rewatchability",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A new detail every viewing."
+        }
+      ]
+    },
+    {
+      "film_key": "title:free-solo:2018",
+      "title": "Free Solo",
+      "year": 2018,
+      "traits": [
+        {
+          "trait_id": "observational_truth",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "The camera watches Alex Honnold risk his life."
+        },
+        {
+          "trait_id": "awe",
+          "value": 0.95,
+          "confidence": 0.95,
+          "rationale": "El Capitan, shot from the void."
+        },
+        {
+          "trait_id": "obsession",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A man who cannot stop climbing."
+        },
+        {
+          "trait_id": "sustained_uncertainty",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Every scene asks whether he survives."
+        },
+        {
+          "trait_id": "beautiful_cinematography",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Vertigo-inducing mountain photography."
+        }
+      ]
+    },
+    {
+      "film_key": "title:wont-you-be-my-neighbor:2018",
+      "title": "Won't You Be My Neighbor?",
+      "year": 2018,
+      "traits": [
+        {
+          "trait_id": "warmth",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "Fred Rogers, remembered by everyone he touched."
+        },
+        {
+          "trait_id": "nostalgia",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "A childhood neighborhood, revisited."
+        },
+        {
+          "trait_id": "archival_richness",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Decades of Neighborhood footage."
+        },
+        {
+          "trait_id": "interview_driven",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Friends, family, and coworkers tell it."
+        },
+        {
+          "trait_id": "comfort_watch",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "A film that makes you want to be kinder."
+        }
+      ]
+    },
+    {
+      "film_key": "title:the-godfather:1972",
+      "title": "The Godfather",
+      "year": 1972,
+      "traits": [
+        {
+          "trait_id": "family",
+          "value": 0.98,
+          "confidence": 0.95,
+          "rationale": "A family business that is also a crime empire."
+        },
+        {
+          "trait_id": "moral_dilemma",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "Michael chooses the family over the life he wanted."
+        },
+        {
+          "trait_id": "ensemble_drama",
+          "value": 0.9,
+          "confidence": 0.9,
+          "rationale": "The Corleones, the capos, the rivals."
+        },
+        {
+          "trait_id": "bleak_ending",
+          "value": 0.8,
+          "confidence": 0.85,
+          "rationale": "The door closes on Kay, and on Michael."
+        },
+        {
+          "trait_id": "sacrifice",
+          "value": 0.85,
+          "confidence": 0.85,
+          "rationale": "Everyone pays for the family."
+        }
+      ]
+    }
+  ]
+}

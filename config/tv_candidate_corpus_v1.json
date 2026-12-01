@@ -1,0 +1,374 @@
+{
+  "version": "1.0.0",
+  "registry_version": "1.0.0",
+  "status": "candidate_review",
+  "scope": "television candidate corpus",
+  "series": [
+    {
+      "series_key": "tv:breaking-bad:2008",
+      "title": "Breaking Bad",
+      "year": 2008,
+      "creators": [
+        "Vince Gilligan"
+      ],
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "themes": [
+        "moral_dilemma",
+        "obsession",
+        "family"
+      ],
+      "tone": "bleak",
+      "era": "2000s",
+      "note": "A chemistry teacher becomes a meth kingpin."
+    },
+    {
+      "series_key": "tv:the-wire:2002",
+      "title": "The Wire",
+      "year": 2002,
+      "creators": [
+        "David Simon"
+      ],
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "themes": [
+        "moral_dilemma",
+        "ensemble_drama",
+        "bleak_ending"
+      ],
+      "tone": "bleak",
+      "era": "2000s",
+      "note": "Baltimore, told institution by institution."
+    },
+    {
+      "series_key": "tv:the-sopranos:1999",
+      "title": "The Sopranos",
+      "year": 1999,
+      "creators": [
+        "David Chase"
+      ],
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "themes": [
+        "family",
+        "moral_dilemma",
+        "obsession"
+      ],
+      "tone": "bleak",
+      "era": "1990s",
+      "note": "A mob boss in therapy."
+    },
+    {
+      "series_key": "tv:mad-men:2007",
+      "title": "Mad Men",
+      "year": 2007,
+      "creators": [
+        "Matthew Weiner"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "themes": [
+        "nostalgia",
+        "identity",
+        "melancholy"
+      ],
+      "tone": "melancholy",
+      "era": "2000s",
+      "note": "Advertising in 1960s New York."
+    },
+    {
+      "series_key": "tv:fleabag:2016",
+      "title": "Fleabag",
+      "year": 2016,
+      "creators": [
+        "Phoebe Waller-Bridge"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "themes": [
+        "witty_dialogue",
+        "grief",
+        "romantic_longing"
+      ],
+      "tone": "bittersweet",
+      "era": "2010s",
+      "note": "A woman, a camera, and a fourth wall."
+    },
+    {
+      "series_key": "tv:ted-lasso:2020",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "creators": [
+        "Jason Sudeikis",
+        "Bill Lawrence"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "themes": [
+        "warmth",
+        "found_family",
+        "comfort_watch"
+      ],
+      "tone": "warm",
+      "era": "2020s",
+      "note": "An American coach, an English football club, relentless kindness."
+    },
+    {
+      "series_key": "tv:succession:2018",
+      "title": "Succession",
+      "year": 2018,
+      "creators": [
+        "Jesse Armstrong"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "themes": [
+        "satirical_bite",
+        "family",
+        "moral_dilemma"
+      ],
+      "tone": "satirical",
+      "era": "2010s",
+      "note": "A media empire's children fight for the throne."
+    },
+    {
+      "series_key": "tv:true-detective:2014",
+      "title": "True Detective",
+      "year": 2014,
+      "creators": [
+        "Nic Pizzolatto"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "themes": [
+        "whodunit_structure",
+        "sustained_uncertainty",
+        "bleak_ending"
+      ],
+      "tone": "bleak",
+      "era": "2010s",
+      "note": "Two detectives, one Louisiana mystery, seventeen years."
+    },
+    {
+      "series_key": "tv:fargo:2014",
+      "title": "Fargo",
+      "year": 2014,
+      "creators": [
+        "Noah Hawley"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "themes": [
+        "caper_energy",
+        "moral_dilemma",
+        "satirical_bite"
+      ],
+      "tone": "darkly comic",
+      "era": "2010s",
+      "note": "A small-town crime spirals out of control."
+    },
+    {
+      "series_key": "tv:the-office:2005",
+      "title": "The Office",
+      "year": 2005,
+      "creators": [
+        "Greg Daniels"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "themes": [
+        "ensemble_comedy",
+        "cringe_comedy",
+        "comfort_watch"
+      ],
+      "tone": "warm",
+      "era": "2000s",
+      "note": "A paper company, a documentary crew, and Michael Scott."
+    },
+    {
+      "series_key": "tv:parks-and-recreation:2009",
+      "title": "Parks and Recreation",
+      "year": 2009,
+      "creators": [
+        "Greg Daniels",
+        "Michael Schur"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "themes": [
+        "warmth",
+        "ensemble_comedy",
+        "comfort_watch"
+      ],
+      "tone": "warm",
+      "era": "2000s",
+      "note": "A small-town parks department with a big heart."
+    },
+    {
+      "series_key": "tv:avatar-the-last-airbender:2005",
+      "title": "Avatar: The Last Airbender",
+      "year": 2005,
+      "creators": [
+        "Michael Dante DiMartino",
+        "Bryan Konietzko"
+      ],
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "themes": [
+        "coming_of_age",
+        "found_family",
+        "childlike_wonder"
+      ],
+      "tone": "warm",
+      "era": "2000s",
+      "note": "A boy, four elements, and a war to end."
+    },
+    {
+      "series_key": "tv:the-simpsons:1989",
+      "title": "The Simpsons",
+      "year": 1989,
+      "creators": [
+        "Matt Groening"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "themes": [
+        "satirical_bite",
+        "family",
+        "ensemble_comedy"
+      ],
+      "tone": "satirical",
+      "era": "1980s",
+      "note": "Springfield's first family."
+    },
+    {
+      "series_key": "tv:planet-earth-ii:2016",
+      "title": "Planet Earth II",
+      "year": 2016,
+      "creators": [
+        "BBC Natural History Unit"
+      ],
+      "genres": [
+        "Documentary"
+      ],
+      "themes": [
+        "observational_truth",
+        "beautiful_cinematography",
+        "awe"
+      ],
+      "tone": "awe",
+      "era": "2010s",
+      "note": "The natural world, filmed like a blockbuster."
+    },
+    {
+      "series_key": "tv:chefs-table:2015",
+      "title": "Chef's Table",
+      "year": 2015,
+      "creators": [
+        "David Gelb"
+      ],
+      "genres": [
+        "Documentary"
+      ],
+      "themes": [
+        "observational_truth",
+        "beautiful_cinematography",
+        "comfort_watch"
+      ],
+      "tone": "warm",
+      "era": "2010s",
+      "note": "Chefs, their craft, and their obsessions."
+    },
+    {
+      "series_key": "tv:dark:2017",
+      "title": "Dark",
+      "year": 2017,
+      "creators": [
+        "Baran bo Odar",
+        "Jantje Friese"
+      ],
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "themes": [
+        "time_travel",
+        "sustained_uncertainty",
+        "bleak_ending"
+      ],
+      "tone": "bleak",
+      "era": "2010s",
+      "note": "A missing child, a cave, and four families across time."
+    },
+    {
+      "series_key": "tv:severance:2022",
+      "title": "Severance",
+      "year": 2022,
+      "creators": [
+        "Dan Erickson"
+      ],
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "themes": [
+        "paranoia",
+        "identity",
+        "dream_logic"
+      ],
+      "tone": "uncanny",
+      "era": "2020s",
+      "note": "Work you and home you never meet."
+    },
+    {
+      "series_key": "tv:the-bear:2022",
+      "title": "The Bear",
+      "year": 2022,
+      "creators": [
+        "Christopher Storer"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "themes": [
+        "grief",
+        "family",
+        "relentless_pacing"
+      ],
+      "tone": "intense",
+      "era": "2020s",
+      "note": "A fine-dining chef inherits a Chicago sandwich shop."
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+{
+  "version": "1.0.0",
+  "traits": [
+    {
+      "id": "sustained_uncertainty",
+      "label": "Sustained uncertainty",
+      "family": "fear_mechanism",
+      "description": "Prolonged uncertainty about threat, truth, or outcome.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "uncertainty",
+        "not knowing"
+      ]
+    },
+    {
+      "id": "isolation",
+      "label": "Isolation",
+      "family": "setting_pressure",
+      "description": "Physical, social, or psychological separation from safety and support.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "isolated",
+        "cut off",
+        "trapped alone"
+      ]
+    },
+    {
+      "id": "liminal_unease",
+      "label": "Liminal unease",
+      "family": "fear_mechanism",
+      "description": "Unease created by transitional, empty, uncanny, or in-between spaces.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "liminal",
+        "uncanny space",
+        "empty spaces"
+      ]
+    },
+    {
+      "id": "psychological_destabilization",
+      "label": "Psychological destabilization",
+      "family": "fear_mechanism",
+      "description": "Fear created through fractured perception, identity, memory, or sanity.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "psychological horror",
+        "losing your mind",
+        "unreliable reality"
+      ]
+    },
+    {
+      "id": "paranoia",
+      "label": "Paranoia",
+      "family": "emotional_effect",
+      "description": "Suspicion that people, institutions, or perceptions cannot be trusted.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "distrust",
+        "everyone is suspect"
+      ]
+    },
+    {
+      "id": "slow_burn",
+      "label": "Slow burn",
+      "family": "pacing",
+      "description": "Deliberate pacing that accumulates meaning or tension before major payoff.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "slow-burning",
+        "patient pacing"
+      ]
+    },
+    {
+      "id": "relentless_pacing",
+      "label": "Relentless pacing",
+      "family": "pacing",
+      "description": "Sustained forward pressure with little emotional or narrative release.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "nonstop",
+        "breakneck",
+        "unrelenting"
+      ]
+    },
+    {
+      "id": "naturalistic_acting",
+      "label": "Naturalistic acting",
+      "family": "performance_style",
+      "description": "Performances designed to feel spontaneous, restrained, and behaviorally real.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "realistic acting",
+        "understated performances"
+      ]
+    },
+    {
+      "id": "minimal_dialogue",
+      "label": "Minimal dialogue",
+      "family": "formal_style",
+      "description": "Storytelling relies substantially on image, sound, or behavior rather than speech.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "little dialogue",
+        "sparse dialogue"
+      ]
+    },
+    {
+      "id": "long_takes",
+      "label": "Long takes",
+      "family": "formal_style",
+      "description": "Extended uninterrupted shots are a meaningful part of the film's visual language.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "long shots",
+        "oner",
+        "extended takes"
+      ]
+    },
+    {
+      "id": "dream_logic",
+      "label": "Dream logic",
+      "family": "narrative_form",
+      "description": "Events follow associative, symbolic, or subconscious logic rather than strict realism.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "dreamlike",
+        "surreal logic"
+      ]
+    },
+    {
+      "id": "nonlinear_storytelling",
+      "label": "Nonlinear storytelling",
+      "family": "narrative_form",
+      "description": "Chronology is rearranged, fragmented, recursive, or otherwise nonsequential.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "nonlinear",
+        "out of order",
+        "fragmented chronology"
+      ]
+    },
+    {
+      "id": "ambiguous_ending",
+      "label": "Ambiguous ending",
+      "family": "ending",
+      "description": "The ending deliberately leaves central meaning, fact, or outcome unresolved.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "open ending",
+        "unclear ending"
+      ]
+    },
+    {
+      "id": "bleak_ending",
+      "label": "Bleak ending",
+      "family": "ending",
+      "description": "The conclusion offers little hope, relief, justice, or emotional restoration.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "dark ending",
+        "hopeless ending"
+      ]
+    },
+    {
+      "id": "hopeful_ending",
+      "label": "Hopeful ending",
+      "family": "ending",
+      "description": "The conclusion preserves meaningful possibility, connection, recovery, or renewal.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "uplifting ending",
+        "hopeful conclusion"
+      ]
+    },
+    {
+      "id": "practical_effects",
+      "label": "Practical effects",
+      "family": "craft",
+      "description": "Physical makeup, creatures, miniatures, sets, or in-camera techniques are prominent.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "practical fx",
+        "in-camera effects"
+      ]
+    },
+    {
+      "id": "stylized_visuals",
+      "label": "Stylized visuals",
+      "family": "craft",
+      "description": "Image design is conspicuously authored, heightened, expressionistic, or artificial.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "visual style",
+        "highly stylized"
+      ]
+    },
+    {
+      "id": "beautiful_cinematography",
+      "label": "Beautiful cinematography",
+      "family": "craft",
+      "description": "The visual presentation produces a strong aesthetic or compositional response.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "gorgeous cinematography",
+        "beautifully shot"
+      ]
+    },
+    {
+      "id": "sound_driven_tension",
+      "label": "Sound-driven tension",
+      "family": "craft",
+      "description": "Sound design, silence, music, or offscreen audio materially drives tension.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "sound design tension",
+        "audio horror"
+      ]
+    },
+    {
+      "id": "grief",
+      "label": "Grief",
+      "family": "emotional_theme",
+      "description": "Bereavement, mourning, or the continuing impact of loss is central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "mourning",
+        "bereavement",
+        "loss"
+      ]
+    },
+    {
+      "id": "melancholy",
+      "label": "Melancholy",
+      "family": "emotional_tone",
+      "description": "A sustained reflective sadness with emotional or aesthetic richness.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "melancholic",
+        "wistful sadness"
+      ]
+    },
+    {
+      "id": "loneliness",
+      "label": "Loneliness",
+      "family": "emotional_theme",
+      "description": "The pain, condition, or consequences of emotional disconnection are central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "alone emotionally",
+        "disconnection"
+      ]
+    },
+    {
+      "id": "warmth",
+      "label": "Warmth",
+      "family": "emotional_tone",
+      "description": "The film creates emotional safety, tenderness, affection, or humane generosity.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "warm",
+        "tender warmth"
+      ]
+    },
+    {
+      "id": "nostalgia",
+      "label": "Nostalgia",
+      "family": "emotional_tone",
+      "description": "Longing for or emotional return to an earlier time, place, or cultural memory.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "nostalgic",
+        "throwback feeling"
+      ]
+    },
+    {
+      "id": "catharsis",
+      "label": "Catharsis",
+      "family": "emotional_effect",
+      "description": "The film produces meaningful emotional release after accumulated pressure.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "cathartic",
+        "emotional release"
+      ]
+    },
+    {
+      "id": "awe",
+      "label": "Awe",
+      "family": "emotional_effect",
+      "description": "A response combining wonder, scale, beauty, terror, or transcendence.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "awe-inspiring",
+        "transcendent"
+      ]
+    },
+    {
+      "id": "emotional_devastation",
+      "label": "Emotional devastation",
+      "family": "emotional_effect",
+      "description": "The film creates an unusually intense and lingering painful emotional impact.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "devastating",
+        "wrecked me",
+        "emotionally destroyed me"
+      ]
+    },
+    {
+      "id": "identity",
+      "label": "Identity",
+      "family": "theme",
+      "description": "The construction, instability, concealment, or discovery of self is central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "sense of self",
+        "who am i"
+      ]
+    },
+    {
+      "id": "memory",
+      "label": "Memory",
+      "family": "theme",
+      "description": "Remembering, forgetting, reconstruction, or unreliable memory is central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "memories",
+        "forgetting"
+      ]
+    },
+    {
+      "id": "obsession",
+      "label": "Obsession",
+      "family": "theme",
+      "description": "Compulsive fixation drives behavior, deterioration, discovery, or conflict.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "fixation",
+        "consumed by"
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "family": "theme",
+      "description": "Family bonds, inheritance, obligation, rupture, or reconciliation are central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "familial",
+        "family dynamics"
+      ]
+    },
+    {
+      "id": "sacrifice",
+      "label": "Sacrifice",
+      "family": "theme",
+      "description": "A character gives up safety, desire, identity, or life for another value.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "self-sacrifice",
+        "giving everything up"
+      ]
+    },
+    {
+      "id": "connection",
+      "label": "Connection",
+      "family": "theme",
+      "description": "The creation, repair, or loss of meaningful human connection is central.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "human connection",
+        "bonding"
+      ]
+    },
+    {
+      "id": "relationship_breakdown",
+      "label": "Relationship breakdown",
+      "family": "theme",
+      "description": "A close relationship deteriorates under pressure, incompatibility, betrayal, or grief.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "marital breakdown",
+        "relationship collapse"
+      ]
+    },
+    {
+      "id": "conversation_value",
+      "label": "Conversation value",
+      "family": "experience",
+      "description": "The film rewards discussion, interpretation, argument, or post-watch analysis.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "good discussion movie",
+        "talk about it afterward"
+      ]
+    },
+    {
+      "id": "rewatchability",
+      "label": "Rewatchability",
+      "family": "experience",
+      "description": "The film invites repeat viewing for comfort, craft, discovery, or pleasure.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "rewatchable",
+        "watch again"
+      ]
+    },
+    {
+      "id": "full_attention",
+      "label": "Full attention",
+      "family": "viewing_context",
+      "description": "The film materially benefits from focused, interruption-free viewing.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "pay attention",
+        "focused viewing"
+      ]
+    },
+    {
+      "id": "background_friendly",
+      "label": "Background friendly",
+      "family": "viewing_context",
+      "description": "The film remains enjoyable with divided attention or casual viewing.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "background movie",
+        "casual watch"
+      ]
+    },
+    {
+      "id": "watch_alone",
+      "label": "Best watched alone",
+      "family": "viewing_context",
+      "description": "The experience is especially effective, comfortable, or immersive when watched alone.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "alone watch",
+        "watch by myself"
+      ]
+    },
+    {
+      "id": "watch_with_friends",
+      "label": "Best watched with friends",
+      "family": "viewing_context",
+      "description": "The experience benefits from a social group, reactions, humor, or shared energy.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "group watch",
+        "movie night"
+      ]
+    },
+    {
+      "id": "late_night",
+      "label": "Late-night fit",
+      "family": "viewing_context",
+      "description": "The film is particularly suited to late-night mood, quiet, darkness, or energy.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "late night",
+        "midnight movie"
+      ]
+    },
+    {
+      "id": "comfort_watch",
+      "label": "Comfort watch",
+      "family": "viewing_context",
+      "description": "The film reliably provides familiarity, emotional regulation, or reassuring pleasure.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "comfort movie",
+        "safe rewatch"
+      ]
+    },
+    {
+      "id": "genuine_fear_response",
+      "label": "Genuine fear response",
+      "family": "personal_response",
+      "description": "Daniel explicitly reports being scared, unsettled, or physically affected by fear.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "scared me",
+        "actually scary",
+        "genuinely scary"
+      ]
+    },
+    {
+      "id": "boredom_response",
+      "label": "Boredom response",
+      "family": "personal_response",
+      "description": "Daniel explicitly reports disengagement, impatience, or lack of stimulation.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "negative",
+      "aliases": [
+        "boring",
+        "bored me",
+        "dragged"
+      ]
+    },
+    {
+      "id": "admiration_without_enjoyment",
+      "label": "Admiration without enjoyment",
+      "family": "personal_response",
+      "description": "Daniel respects the craft or achievement but did not enjoy the experience.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "respect it but did not like it",
+        "admired it more than enjoyed it"
+      ]
+    },
+    {
+      "id": "christmas_cheer",
+      "label": "Christmas cheer",
+      "family": "seasonal_mood",
+      "description": "Open-hearted festive joy and goodwill.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "holiday cheer",
+        "festive joy"
+      ]
+    },
+    {
+      "id": "holiday_cynicism",
+      "label": "Holiday cynicism",
+      "family": "seasonal_mood",
+      "description": "A skeptical or weary stance toward holiday sentiment.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "christmas cynicism"
+      ]
+    },
+    {
+      "id": "winter_atmosphere",
+      "label": "Winter atmosphere",
+      "family": "seasonal_mood",
+      "description": "Snow, cold, and winter light shape the film's mood.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "snowy mood",
+        "winter mood"
+      ]
+    },
+    {
+      "id": "new_years_eve_energy",
+      "label": "New Year's Eve energy",
+      "family": "seasonal_mood",
+      "description": "The turn of the year drives the story or its climax.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "new years eve"
+      ]
+    },
+    {
+      "id": "queer_joy",
+      "label": "Queer joy",
+      "family": "romance",
+      "description": "Queer love and community portrayed with joy rather than tragedy.",
+      "kind": "daniel_evidence",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "queer romance",
+        "gay joy"
+      ]
+    },
+    {
+      "id": "romantic_longing",
+      "label": "Romantic longing",
+      "family": "romance",
+      "description": "Yearning for love or for a person who feels out of reach.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "longing"
+      ]
+    },
+    {
+      "id": "meet_cute_energy",
+      "label": "Meet-cute energy",
+      "family": "romance",
+      "description": "A charming, fated first meeting between romantic leads.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "meet cute"
+      ]
+    },
+    {
+      "id": "slapstick_chaos",
+      "label": "Slapstick chaos",
+      "family": "comedy",
+      "description": "Physical comedy, pratfalls, and escalating chaos.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "slapstick"
+      ]
+    },
+    {
+      "id": "ensemble_comedy",
+      "label": "Ensemble comedy",
+      "family": "comedy",
+      "description": "A large cast trading jokes and colliding storylines.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "ensemble cast comedy"
+      ]
+    },
+    {
+      "id": "satirical_bite",
+      "label": "Satirical bite",
+      "family": "comedy",
+      "description": "Comedy with a sharp edge aimed at money, class, or institutions.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "satire"
+      ]
+    },
+    {
+      "id": "musical_numbers",
+      "label": "Musical numbers",
+      "family": "spectacle",
+      "description": "Characters break into song as part of the storytelling.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "musical"
+      ]
+    },
+    {
+      "id": "caper_energy",
+      "label": "Caper energy",
+      "family": "spectacle",
+      "description": "A scheme, con, or heist drives the plot forward.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "heist energy",
+        "con movie"
+      ]
+    },
+    {
+      "id": "action_spectacle",
+      "label": "Action spectacle",
+      "family": "spectacle",
+      "description": "Large-scale action set pieces and stunts.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "action"
+      ]
+    },
+    {
+      "id": "found_family",
+      "label": "Found family",
+      "family": "family_theme",
+      "description": "Misfits become a family by choice rather than blood.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "chosen family"
+      ]
+    },
+    {
+      "id": "redemption_arc",
+      "label": "Redemption arc",
+      "family": "family_theme",
+      "description": "A character earns a second chance and changes.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "redemption"
+      ]
+    },
+    {
+      "id": "childlike_wonder",
+      "label": "Childlike wonder",
+      "family": "family_theme",
+      "description": "The story is seen through a child's sense of wonder.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "childlike"
+      ]
+    },
+    {
+      "id": "holiday_miracle",
+      "label": "Holiday miracle",
+      "family": "family_theme",
+      "description": "An unlikely, generous turn of events saves the day.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "christmas miracle"
+      ]
+    },
+    {
+      "id": "gothic_fantasy",
+      "label": "Gothic fantasy",
+      "family": "spectacle",
+      "description": "Dark fairy-tale visuals, twisted suburbia, and macabre romance.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "gothic"
+      ]
+    },
+    {
+      "id": "dark_holiday",
+      "label": "Dark holiday",
+      "family": "seasonal_mood",
+      "description": "Christmas used as a backdrop for horror or menace.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "christmas horror"
+      ]
+    },
+    {
+      "id": "christmas_eve_fit",
+      "label": "Christmas Eve fit",
+      "family": "viewing_context",
+      "description": "Best watched on Christmas Eve itself.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "christmas eve"
+      ]
+    },
+    {
+      "id": "group_watch_energy",
+      "label": "Group watch energy",
+      "family": "viewing_context",
+      "description": "Built for a room full of people reacting together.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "watch party"
+      ]
+    },
+    {
+      "id": "cozy_night_fit",
+      "label": "Cozy night fit",
+      "family": "viewing_context",
+      "description": "Best watched curled up on a cold night.",
+      "kind": "context",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "cozy night"
+      ]
+    },
+    {
+      "id": "moral_dilemma",
+      "label": "Moral dilemma",
+      "family": "drama",
+      "description": "Characters face a choice between two wrongs or two rights.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "moral choice"
+      ]
+    },
+    {
+      "id": "coming_of_age",
+      "label": "Coming of age",
+      "family": "drama",
+      "description": "A young person crosses into adulthood over the course of the story.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "growing up"
+      ]
+    },
+    {
+      "id": "ensemble_drama",
+      "label": "Ensemble drama",
+      "family": "drama",
+      "description": "A large cast whose interwoven lives carry the drama.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "ensemble cast drama"
+      ]
+    },
+    {
+      "id": "witty_dialogue",
+      "label": "Witty dialogue",
+      "family": "comedy",
+      "description": "Fast, clever, quotable conversation as the main comic engine.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "clever dialogue"
+      ]
+    },
+    {
+      "id": "farce_energy",
+      "label": "Farce energy",
+      "family": "comedy",
+      "description": "Escalating misunderstandings, mistaken identity, and doors slamming.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "farce"
+      ]
+    },
+    {
+      "id": "cringe_comedy",
+      "label": "Cringe comedy",
+      "family": "comedy",
+      "description": "Humor from secondhand embarrassment and social disaster.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "secondhand embarrassment"
+      ]
+    },
+    {
+      "id": "deadpan_humor",
+      "label": "Deadpan humor",
+      "family": "comedy",
+      "description": "Jokes delivered flat, with the absurdity left to sit.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "dry humor"
+      ]
+    },
+    {
+      "id": "romantic_chemistry",
+      "label": "Romantic chemistry",
+      "family": "romance",
+      "description": "Two leads whose scenes together spark.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "bittersweet_romance",
+      "label": "Bittersweet romance",
+      "family": "romance",
+      "description": "A love story that ends in loss, distance, or what-if.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "sad romance"
+      ]
+    },
+    {
+      "id": "twist_reveal",
+      "label": "Twist reveal",
+      "family": "thriller",
+      "description": "A late revelation reframes everything that came before.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "plot twist"
+      ]
+    },
+    {
+      "id": "ticking_clock",
+      "label": "Ticking clock",
+      "family": "thriller",
+      "description": "A deadline drives the tension upward.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "race against time"
+      ]
+    },
+    {
+      "id": "cat_and_mouse",
+      "label": "Cat and mouse",
+      "family": "thriller",
+      "description": "A hunter and a hunted outthinking each other.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "pursuit"
+      ]
+    },
+    {
+      "id": "conspiracy_web",
+      "label": "Conspiracy web",
+      "family": "thriller",
+      "description": "A hidden network of power pulling the strings.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "conspiracy"
+      ]
+    },
+    {
+      "id": "speculative_world",
+      "label": "Speculative world",
+      "family": "sci-fi",
+      "description": "A fully imagined future, technology, or alternate reality.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "time_travel",
+      "label": "Time travel",
+      "family": "sci-fi",
+      "description": "Characters move through time and live with the consequences.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "time loop"
+      ]
+    },
+    {
+      "id": "dystopian_warning",
+      "label": "Dystopian warning",
+      "family": "sci-fi",
+      "description": "A broken future that warns about the present.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "dystopia"
+      ]
+    },
+    {
+      "id": "first_contact",
+      "label": "First contact",
+      "family": "sci-fi",
+      "description": "Humanity meets something not human for the first time.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "alien contact"
+      ]
+    },
+    {
+      "id": "hand_drawn_charm",
+      "label": "Hand-drawn charm",
+      "family": "animation",
+      "description": "The visible warmth of drawn animation.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "hand drawn"
+      ]
+    },
+    {
+      "id": "stop_motion_craft",
+      "label": "Stop-motion craft",
+      "family": "animation",
+      "description": "Physical models moved frame by frame.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "stop motion"
+      ]
+    },
+    {
+      "id": "animated_worldbuilding",
+      "label": "Animated worldbuilding",
+      "family": "animation",
+      "description": "A world that could only exist in animation.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "animated world"
+      ]
+    },
+    {
+      "id": "observational_truth",
+      "label": "Observational truth",
+      "family": "documentary",
+      "description": "The camera watches real life without staging it.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "observational"
+      ]
+    },
+    {
+      "id": "archival_richness",
+      "label": "Archival richness",
+      "family": "documentary",
+      "description": "Rare footage and records carry the story.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "archive footage"
+      ]
+    },
+    {
+      "id": "interview_driven",
+      "label": "Interview driven",
+      "family": "documentary",
+      "description": "People telling their own story to camera.",
+      "kind": "fact",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "talking heads"
+      ]
+    },
+    {
+      "id": "chase_energy",
+      "label": "Chase energy",
+      "family": "action",
+      "description": "Pursuits, escapes, and momentum as the main thrill.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "chase"
+      ]
+    },
+    {
+      "id": "underdog_fight",
+      "label": "Underdog fight",
+      "family": "action",
+      "description": "Someone outmatched who fights anyway.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "positive",
+      "aliases": [
+        "underdog"
+      ]
+    },
+    {
+      "id": "whodunit_structure",
+      "label": "Whodunit structure",
+      "family": "mystery",
+      "description": "A puzzle with suspects, clues, and a reveal.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "neutral",
+      "aliases": [
+        "whodunit"
+      ]
+    },
+    {
+      "id": "unreliable_narrator",
+      "label": "Unreliable narrator",
+      "family": "mystery",
+      "description": "The storyteller cannot be fully trusted.",
+      "kind": "interpretation",
+      "value_type": "continuous",
+      "polarity": "contextual",
+      "aliases": [
+        "unreliable narration"
+      ]
+    }
+  ]
+}

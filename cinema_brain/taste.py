@@ -13,6 +13,10 @@ from .evidence.model import now_iso
 
 MODEL_VERSION = "taste-text-1.0.0"
 RATING_WEIGHTS = {0.5: -4.0, 1.0: -3.4, 1.5: -2.6, 2.0: -1.6, 2.5: -0.6, 3.0: 0.3, 3.5: 1.4, 4.0: 2.6, 4.5: 3.4, 5.0: 4.0}
+# Sentiment word lists shared with cinema_brain.diary_signals so diary notes
+# and review text are scored with the same vocabulary.
+POSITIVE_WORDS = ("love", "loved", "great", "good", "scared me", "worked", "effective")
+NEGATIVE_WORDS = ("hate", "hated", "boring", "bad", "didn't work", "did not work", "annoying")
 
 
 def rating_weight(rating: float | None) -> float:
@@ -48,8 +52,8 @@ def infer_traits(text: str, taxonomy: dict[str, Any]) -> dict[str, float]:
         if phrase.lower() in normalized:
             for trait in traits:
                 scores[trait] += 1.0
-    positive = ("love", "loved", "great", "good", "scared me", "worked", "effective")
-    negative = ("hate", "hated", "boring", "bad", "didn't work", "did not work", "annoying")
+    positive = POSITIVE_WORDS
+    negative = NEGATIVE_WORDS
     multiplier = -1.0 if any(x in normalized for x in negative) else 1.25 if any(x in normalized for x in positive) else 1.0
     return {trait: round(value * multiplier, 3) for trait, value in scores.items()}
 

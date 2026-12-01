@@ -50,13 +50,24 @@ def build_diverse_slate(
     slate_size: int = DEFAULT_SLATE_SIZE,
     relevance_weight: float = DEFAULT_RELEVANCE_WEIGHT,
     diversity_weight: float = DEFAULT_DIVERSITY_WEIGHT,
+    min_novelty: float = 0.0,
 ) -> dict[str, Any]:
-    """Re-rank eligible recommendations into a relevance-preserving diverse slate."""
+    """Re-rank eligible recommendations into a relevance-preserving diverse slate.
+
+    ``min_novelty`` is a diversity floor: at each pick, candidates whose trait
+    novelty against the already-selected films is below the floor are skipped
+    while any candidate clears it. When no candidate clears the floor, the
+    best remaining candidate is taken anyway and counted in
+    ``novelty_floor_skipped``. A floor of 0.0 (the default) keeps the old
+    behaviour exactly.
+    """
     candidates = [dict(item) for item in ranking.get("recommendations", [])]
     if slate_size < 1:
         raise ValueError("slate_size must be positive")
     if abs((relevance_weight + diversity_weight) - 1.0) > 1e-9:
         raise ValueError("relevance_weight and diversity_weight must sum to 1")
+    if not 0.0 <= min_novelty <= 1.0:
+        raise ValueError("min_novelty must be between 0 and 1")
 
     raw = sorted(
         candidates,
@@ -65,6 +76,7 @@ def build_diverse_slate(
     )
     selected: list[dict[str, Any]] = []
     remaining = raw[:]
+    floor_skipped = 0
 
     while remaining and len(selected) < slate_size:
         best: dict[str, Any] | None = None
@@ -72,10 +84,22 @@ def build_diverse_slate(
         for candidate in remaining:
             relevance = float(candidate.get("taste_score", 0.0))
             novelty = _novelty(candidate, selected)
+            if selected and novelty < min_novelty:
+                continue
             slate_value = relevance_weight * relevance + diversity_weight * novelty
             if slate_value > best_value:
                 best = candidate
                 best_value = slate_value
+        if best is None:
+            # Nobody clears the floor; take the best available and count it.
+            for candidate in remaining:
+                relevance = float(candidate.get("taste_score", 0.0))
+                novelty = _novelty(candidate, selected)
+                slate_value = relevance_weight * relevance + diversity_weight * novelty
+                if slate_value > best_value:
+                    best = candidate
+                    best_value = slate_value
+            floor_skipped += 1
         assert best is not None
         remaining.remove(best)
         best["raw_rank"] = next(
@@ -109,6 +133,7 @@ def build_diverse_slate(
         "slate_size": len(selected),
         "relevance_weight": relevance_weight,
         "diversity_weight": diversity_weight,
+        "min_novelty": min_novelty,
         "raw_top": [
             {"film_key": item.get("film_key"), "title": item.get("title"), "raw_rank": index}
             for index, item in enumerate(raw[:slate_size], start=1)
@@ -119,6 +144,7 @@ def build_diverse_slate(
             "trait_assignment_count": total_assignments,
             "trait_diversity_ratio": round(diversity_ratio, 6),
             "discovery_count": sum(1 for item in selected if item["slate_role"] == "discovery"),
+            "novelty_floor_skipped": floor_skipped,
             "average_novelty": round(
                 sum(float(item["novelty_score"]) for item in selected) / len(selected), 6
             ) if selected else 0.0,
